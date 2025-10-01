@@ -3,14 +3,6 @@
 Avera is a **modern and minimal e-commerce web app** built with **React + Vite + TailwindCSS**.  
 It fetches product data dynamically from [DummyJSON API](https://dummyjson.com) and includes features like a MegaMenu, category pages, product detail pages, and a shopping cart with context management.
 
----
-
-## 🚀 Preview
-
-![Avera Screenshot](./screenshot.png)  
-_(ضع هنا صورة من الموقع أو اللوجو – سمّي الصورة screenshot.png وحطها في جذر المشروع)_
-
----
 
 ## ✨ Features
 
